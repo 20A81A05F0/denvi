@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="DENVI logo option 2">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#AAB6C9"/>
+    </linearGradient>
+  </defs>
+  <path d="M20 14H31.5C43.5 14 52 22 52 32C52 42 43.5 50 31.5 50H20" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M20 22H31C38.5 22 43.5 26.2 43.5 32C43.5 37.8 38.5 42 31 42H20" fill="none" stroke="url(#g)" stroke-width="2" stroke-linecap="round" stroke-opacity="0.7"/>
+  <circle cx="20" cy="32" r="2.5" fill="#F5F7FB"/>
+</svg>
